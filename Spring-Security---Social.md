@@ -2,6 +2,47 @@
 
 ***
 
+## Feature
+내가 생각하는 중요 SS(spring-security) 의 특징 두가지다.
+
+1.Comprehensive and extensible support for both Authentication and Authorization
+
+인증 : 로그인 기능
+권한 : 로그인 한사람이 사용할 수 있는 기능.
+
+2.Protection against attacks like session fixation, clickjacking, cross site request forgery, etc
+
+여러 보안 공격 기법을 막아준다.
+
+다음은 SS 문서에 기술된 세부특징이다.
+
+* Require authentication to every URL in your application
+
+* Generate a login form for you
+
+* Allow the user with the Username user and the Password password to authenticate with form based authentication
+
+* Allow the user to logout
+
+* CSRF attack prevention
+
+* Session Fixation protection
+
+* Security Header integration
+
+* HTTP Strict Transport Security for secure requests
+
+* X-Content-Type-Options integration
+
+* Cache Control (can be overridden later by your application to allow caching of your static resources)
+
+* X-XSS-Protection integration
+
+* X-Frame-Options integration to help prevent Clickjacking
+
+
+session fixation : 
+
 ## References
 
 ### Security
